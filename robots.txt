@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akaed4021.github.io/web-games/sitemap.xml
